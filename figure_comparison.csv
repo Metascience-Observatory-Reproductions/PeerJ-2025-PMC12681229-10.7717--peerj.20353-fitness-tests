@@ -1,0 +1,9 @@
+panel,group,file_mean,file_lo,file_hi,figure_mean,figure_lo,figure_hi,max_abs_diff,read_accuracy,agrees
+Stunkard Scale,Non-Athletes,4.315,4.044,4.586,4.318,4.044,4.585,0.003,0.007,yes
+Stunkard Scale,Athletes,5.826,5.561,6.091,5.821,5.560,6.091,0.005,0.007,yes
+Shuttle Run Test,Non-Athletes,8.010,7.858,8.163,8.016,7.858,8.162,0.006,0.007,yes
+Shuttle Run Test,Athletes,9.959,9.810,10.108,9.954,9.810,10.109,0.005,0.007,yes
+V Sit-and-Reach Test,Non-Athletes,13.017,12.190,13.844,13.018,12.190,13.843,0.001,0.013,yes
+V Sit-and-Reach Test,Athletes,14.498,13.689,15.307,14.495,13.692,15.304,0.003,0.013,yes
+Wall Sit Test,Non-Athletes,58.300,55.288,61.312,58.301,55.290,61.312,0.002,0.034,yes
+Wall Sit Test,Athletes,63.168,60.222,66.114,63.160,60.226,66.111,0.008,0.034,yes
